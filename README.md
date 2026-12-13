@@ -4,7 +4,7 @@
 
 ### Full-Stack Web Developer · Building SaaS for restaurants in Lebanon
 
-[Email](mailto:etawi.2002@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mhmd-etawi-6891821b6/) · Open to remote roles
+[Email](mailto:etawi.2002@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohammad-itawi-6891821b6/) · Open to remote roles
 
 </div>
 
